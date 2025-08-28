@@ -1,0 +1,15 @@
+build/
+node_modules/
+/weather-server-typescript/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env
+.env.*.local
+*.log
+.DS_Store
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+# build artifacts (optional - keep build committed for runnable package if desired)
+# /weather-server-typescript/build/
